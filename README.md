@@ -42,7 +42,7 @@ Feel free to check out my repositories, contribute to open-source, or just drop 
 ---
 
 ## 🌐 Socials:  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](www.linkedin.com/in/shubhampatel8604)  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shubhampatel8604/)  
   
 
 
